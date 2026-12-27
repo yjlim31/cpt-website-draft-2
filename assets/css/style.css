@@ -1412,3 +1412,16 @@ html[lang^="zh"] .where :is(h2,h3){word-break:keep-all;overflow-wrap:anywhere}
 .how-steps.ca-steps{grid-template-columns:repeat(3,1fr)}
 :lang(zh) :is(.ca-steps h3,.ca-two h2){font-family:"PingFang SC","Microsoft YaHei",sans-serif}
 @media (max-width:800px){.ca-two,.how-steps.ca-steps{grid-template-columns:1fr}}
+.ca-band{padding-top:clamp(36px,4vw,56px)}
+.ca-band+.pad{padding-top:clamp(36px,4vw,56px)}
+.dt-facts.ca-facts{grid-template-columns:repeat(4,1fr);margin-top:0}
+.ca-teams{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:44px}
+.ca-teams>div{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.ca-teams>div:nth-child(n+4){grid-column:span 3}
+.ca-teams h3,.ca-todo h3{font-size:22px;letter-spacing:0;margin-bottom:8px}
+.ca-teams p{color:var(--muted);font-size:16px;line-height:1.6}
+.ca-todo{margin-top:40px}
+.ca-todo>div{border:2px dashed var(--royal);border-radius:22px;padding:26px}
+#apply .how-steps li{background:var(--ice)}
+:lang(zh) :is(.ca-teams h3,.ca-todo h3){font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+@media (max-width:800px){.dt-facts.ca-facts{grid-template-columns:1fr 1fr}.ca-teams{grid-template-columns:1fr}.ca-teams>div,.ca-teams>div:nth-child(n+4){grid-column:auto}}
