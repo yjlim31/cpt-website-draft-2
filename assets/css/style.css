@@ -1368,3 +1368,20 @@ html[lang^="zh"] .where :is(h2,h3){word-break:keep-all;overflow-wrap:anywhere}
   .hero:has(.btn-wa) .t-price{order:-1}
   .cc-open body:has(.btn-wa) .wa{display:none}
 }
+
+/* case studies */
+.cs-quote{margin:22px 0 0;padding:4px 0 4px 20px;border-left:4px solid var(--lime)}
+.cs-quote p{font-size:clamp(17px,1.4vw,20px);font-weight:600;color:var(--ink);line-height:1.45}
+.cs-quote p::before{content:"\201C"}.cs-quote p::after{content:"\201D"}
+.cs-quote footer{margin-top:4px;padding:0;background:none;font-size:14px;color:var(--muted)}
+.cs-list{list-style:none;display:grid;gap:8px;margin:14px 0 26px;padding:0}
+.cs-list:last-child{margin-bottom:0}
+.cs-list li{font-weight:600;color:var(--ink);padding-left:18px;position:relative}
+.cs-list li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--royal)}
+.cs-pics{margin-top:clamp(28px,4vw,48px)}
+.cs-one figure{margin:0;border-radius:22px;overflow:hidden}
+.cs-one img{display:block;width:100%;height:clamp(240px,34vw,460px);object-fit:cover;object-position:50% 65%}
+.alt-bg.cs-case .dt-facts>div{background:#fff}
+.cs-more a{color:var(--royal);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:600px){.cs-pics figure:last-child:nth-child(4){grid-column:1/-1}}
+:lang(zh) .cs-case .prog-side h3{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
