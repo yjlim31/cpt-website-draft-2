@@ -1402,3 +1402,13 @@ html[lang^="zh"] .where :is(h2,h3){word-break:keep-all;overflow-wrap:anywhere}
 .jb-table tbody th{color:var(--ink);font-weight:700;width:30%}
 @media (max-width:640px){.jb-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.jb-table,.jb-table tbody,.jb-table tr{display:block}.jb-table tbody tr{padding:18px 20px;border-bottom:1px solid var(--line)}.jb-table tbody tr:last-child{border-bottom:0}.jb-table tbody th,.jb-table tbody td{display:block;width:auto;padding:0;border:0}.jb-table td{margin-top:6px}}
 @media (min-width:1001px){.pp-grid.dt-sibs.jb-five{grid-template-columns:repeat(6,1fr)}.jb-five .pp-card{grid-column:span 2}.jb-five .pp-card:nth-child(n+4){grid-column:span 3}}
+
+/* careers */
+.ca-two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ca-two .prog-side{display:flex;flex-direction:column;align-items:flex-start;gap:14px;position:static}
+.ca-two h2{font-size:clamp(26px,2.4vw,36px);line-height:1.15}
+.ca-two p{font-size:17px;line-height:1.65;margin:0}
+.ca-two .btn{margin-top:auto}
+.how-steps.ca-steps{grid-template-columns:repeat(3,1fr)}
+:lang(zh) :is(.ca-steps h3,.ca-two h2){font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+@media (max-width:800px){.ca-two,.how-steps.ca-steps{grid-template-columns:1fr}}
