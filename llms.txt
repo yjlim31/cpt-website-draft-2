@@ -10,7 +10,7 @@
 
 - [About CPT Development | Team Building Company in Malaysia](https://yjlim31.github.io/cpt-website-draft-2/about.html): About CPT Development: a Malaysian team building and HRD Corp training provider in Iskandar Puteri, Johor. Meet our team and our Golden Bull Award 2025 story.
 - [Team Building Case Studies: Desaru, Johor and Selangor | CPT](https://yjlim31.github.io/cpt-website-draft-2/case-studies.html): Real team building programmes run by CPT: Infor in Desaru, Jurukur Jayamas in Desaru and Klinik Dr Bazilah in Selangor. Group size, activities and feedback.
-- [Careers and Trainer Opportunities in Johor Bahru | CPT](https://yjlim31.github.io/cpt-website-draft-2/careers.html): Work with CPT Development in Iskandar Puteri, Johor Bahru. We welcome enquiries from people who want to join our team and from trainers in any field.
+- [Careers: Sales Team and HRD Corp Certified Trainers | CPT](https://yjlim31.github.io/cpt-website-draft-2/careers.html): Work with CPT Development: sales positions with basic salary, commission and quarterly profit sharing, and collaboration for HRD Corp certified trainers.
 - [AI Training Course in Johor Bahru (HRD Corp Claimable) | CPT](https://yjlim31.github.io/cpt-website-draft-2/ai-training.html): Hands-on AI training for business owners, marketing and admin teams in Johor Bahru. 1 to 2 days, 10 to 40 participants, HRD Corp claimable.
 - [Company Annual Dinner Organiser in Malaysia | CPT](https://yjlim31.github.io/cpt-website-draft-2/annual-dinner.html): Annual dinner organiser across Malaysia: theme, stage, emcee, awards, lucky draw and performances for 20 to 500 guests, planned and run for you.
 - [Business Coach in Johor Bahru | 1-on-1 Coaching | CPT](https://yjlim31.github.io/cpt-website-draft-2/business-coaching.html): 1-on-1 business coaching in Johor Bahru or online: six private sessions with an ICF-certified coach for business owners and leaders.
@@ -40,7 +40,7 @@
 - [全马团建公司｜HRD Corp（HRDF）可申请｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/): CPT 是总部位于新山（JB）的全马团建公司，提供酒店、巴士、餐饮、定制团队 T 恤与活动的一站式服务，覆盖吉隆坡、雪兰莪、马六甲、槟城等地，HRD Corp（HRDF）可申请。
 - [关于 CPT Development｜马来西亚团建与企业培训公司](https://yjlim31.github.io/cpt-website-draft-2/zh/about.html): CPT Development 是柔佛依斯干达公主城的 HRD Corp 注册培训机构，2022 年成立，培训师和教练有 6 年至近 30 年经验，服务全马 300 多家公司与机构。认识我们的团队。
 - [团建客户案例｜迪沙鲁、柔佛与雪兰莪｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/case-studies.html): CPT 举办过的真实团建案例：Infor 与 Jurukur Jayamas（柔佛迪沙鲁）、Klinik Dr Bazilah（雪兰莪）。看人数、活动内容与参加者评价。
-- [招聘与培训师合作｜新山｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/careers.html): 加入新山依斯干达公主城的 CPT Development。欢迎求职者查询目前的职位，也欢迎各行业的培训师联系合作。
+- [招聘销售人员与 HRD Corp 认证培训师合作｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/careers.html): 加入 CPT Development：招聘销售人员，底薪另加佣金和季度分红；也欢迎持有 HRD Corp 认证的培训师合作，按场计算讲师费。
 - [全马团建活动｜新山、吉隆坡、马六甲、槟城｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/team-building.html): 五种团建活动，适合 10 至 500 人，新山、迪沙鲁、马六甲、吉隆坡、槟城等全马各地均可举办，HRD Corp（HRDF）可申请。一个工作日内报价。
 - [公司旅行、家庭日与年度晚宴策划｜全马｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/corporate-retreat.html): 全马公司旅行、企业会议、家庭日和年度晚宴，从场地、交通、餐饮到司仪和游戏，由 CPT Development 全程策划。
 - [公司旅行与年终会议策划｜全马｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/company-retreat.html): 1 至 3 天的年度公司旅行会议：回顾过去一年，制定来年目标。可在全马各地的酒店或度假村举办，适合 20 至 500 人。

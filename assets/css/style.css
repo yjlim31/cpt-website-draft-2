@@ -1400,7 +1400,7 @@ html[lang^="zh"] .where :is(h2,h3){word-break:keep-all;overflow-wrap:anywhere}
 @media (min-width:1001px){.pp-grid.dt-sibs.jb-five{grid-template-columns:repeat(6,1fr)}.jb-five .pp-card{grid-column:span 2}.jb-five .pp-card:nth-child(n+4){grid-column:span 3}}
 
 /* careers */
-.ca-two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ca-two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
 .ca-two .prog-side{display:flex;flex-direction:column;align-items:flex-start;gap:14px;position:static}
 .ca-two h2{font-size:clamp(26px,2.4vw,36px);line-height:1.15}
 .ca-two p{font-size:17px;line-height:1.65;margin:0}
@@ -1408,6 +1408,19 @@ html[lang^="zh"] .where :is(h2,h3){word-break:keep-all;overflow-wrap:anywhere}
 .how-steps.ca-steps{grid-template-columns:repeat(3,1fr)}
 :lang(zh) :is(.ca-steps h3,.ca-two h2){font-family:"PingFang SC","Microsoft YaHei",sans-serif}
 @media (max-width:800px){.ca-two,.how-steps.ca-steps{grid-template-columns:1fr}}
+.ca-band{padding-top:clamp(36px,4vw,56px)}
+.ca-band+.pad{padding-top:clamp(36px,4vw,56px)}
+.dt-facts.ca-facts{grid-template-columns:repeat(4,1fr);margin-top:0}
+.ca-tag{font-size:14px;font-weight:700;color:var(--ink);background:var(--lime);padding:5px 12px;border-radius:999px}
+.ca-two h3{font-size:19px;letter-spacing:0;margin:8px 0 0}
+.ca-list{width:100%;margin:0 0 14px}
+.ca-list div{display:grid;grid-template-columns:minmax(120px,2fr) 3fr;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.ca-two .ca-note{background:var(--ice);border-radius:16px;padding:16px 18px;font-size:16px;margin-bottom:14px}
+.ca-note small{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.ca-list dt{color:var(--muted)}
+.ca-list dd{margin:0;font-weight:700;color:var(--ink)}
+:lang(zh) .ca-two h3{font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+@media (max-width:800px){.dt-facts.ca-facts{grid-template-columns:1fr 1fr}}
 
 /* client logo grid on the home page */
 .client-grid{list-style:none;margin:32px 0 10px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
