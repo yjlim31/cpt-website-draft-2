@@ -1,6 +1,6 @@
 # CPT Development
 
-> Team building company that works anywhere in Malaysia, including Kuala Lumpur, Selangor, Penang, Melaka and Johor. Office in Iskandar Puteri, Johor Bahru (CPT Training Development Sdn. Bhd.). Registered HRD Corp (formerly HRDF) training provider, established in 2022, with trainers and coaches who have 6 to nearly 30 years of experience, and 300+ organisations served. Runs programmes across Malaysia and manages the full event: resort or hotel booking, bus transport, meals, customised team T-shirts, programme design, certified trainers and HRD Corp claim documents. Clients can choose their own resort or hotel, or ask CPT to suggest one.
+> Team building company that works anywhere in Malaysia, both Peninsular and East Malaysia, including Kuala Lumpur, Selangor, Penang, Melaka, Johor, Sabah and Sarawak. Office in Iskandar Puteri, Johor Bahru (CPT Training Development Sdn. Bhd.). Registered HRD Corp (formerly HRDF) training provider, established in 2022, with trainers and coaches who have 6 to nearly 30 years of experience, and 300+ organisations served. Runs programmes across Malaysia and manages the full event: resort or hotel booking, bus transport, meals, customised team T-shirts, programme design, certified trainers and HRD Corp claim documents. Clients can choose their own resort or hotel, or ask CPT to suggest one.
 
 - WhatsApp: +60 18-970 8823 (hall rental: +60 18-760 3066)
 - Email: contact@cpttraining.my
@@ -32,7 +32,6 @@
 - [Points of You® Workshop in Johor Bahru | CPT Development](https://yjlim31.github.io/cpt-website-draft-2/points-of-you.html): A Points of You® workshop in Johor Bahru led by a certified practitioner. Photo cards and guided questions that open honest team conversations.
 - [Privacy Notice (PDPA) | CPT Development](https://yjlim31.github.io/cpt-website-draft-2/privacy.html): How CPT Training Development Sdn. Bhd. collects, uses and protects personal data under the Personal Data Protection Act 2010, in English and Bahasa Malaysia.
 - [Team Building Activities in Malaysia: JB, KL, Melaka, Penang | CPT](https://yjlim31.github.io/cpt-website-draft-2/team-building.html): Five team building programmes for 10 to 500 people, run anywhere in Malaysia: JB, Desaru, Melaka, KL, Penang. HRD Corp (HRDF) claimable. Quote in one working day.
-- [Team Building in Johor Bahru (JB) | HRD Corp Claimable | CPT](https://yjlim31.github.io/cpt-website-draft-2/team-building-johor-bahru.html): Team building in Johor Bahru by a local team: at a JB hotel, our own hall or a Desaru beach resort. From 15 people, up to RM230 + SST per person.
 - [Company Values Team Building in Malaysia | Values in Action | CPT](https://yjlim31.github.io/cpt-website-draft-2/values-in-action.html): Team building challenges designed around your own company values, with a facilitated debrief. Up to 300 people, across Malaysia, HRD Corp claimable.
 - [Fun Team Bonding Day in Malaysia | Wellness & Recharge | CPT](https://yjlim31.github.io/cpt-website-draft-2/wellness-recharge-day.html): A fun team bonding day at the beach, a park or a resort: ice-breakers, games and friendly challenges. HRD Corp claimable, anywhere in Malaysia.
 
@@ -43,7 +42,6 @@
 - [团建客户案例｜迪沙鲁、柔佛与雪兰莪｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/case-studies.html): CPT 举办过的真实团建案例：Infor 与 Jurukur Jayamas（柔佛迪沙鲁）、Klinik Dr Bazilah（雪兰莪）。看人数、活动内容与参加者评价。
 - [招聘与培训师合作｜新山｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/careers.html): 加入新山依斯干达公主城的 CPT Development。欢迎求职者查询目前的职位，也欢迎各行业的培训师联系合作。
 - [全马团建活动｜新山、吉隆坡、马六甲、槟城｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/team-building.html): 五种团建活动，适合 10 至 500 人，新山、迪沙鲁、马六甲、吉隆坡、槟城等全马各地均可举办，HRD Corp（HRDF）可申请。一个工作日内报价。
-- [新山团建公司｜HRD Corp（HRDF）可申请｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/team-building-johor-bahru.html): 新山本地团建公司，办公室在依斯干达公主城。可在新山酒店、CPT 场地或迪沙鲁海边度假村举办，15 人起，培训师费用每人最高 RM230 + SST。
 - [公司旅行、家庭日与年度晚宴策划｜全马｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/corporate-retreat.html): 全马公司旅行、企业会议、家庭日和年度晚宴，从场地、交通、餐饮到司仪和游戏，由 CPT Development 全程策划。
 - [公司旅行与年终会议策划｜全马｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/company-retreat.html): 1 至 3 天的年度公司旅行会议：回顾过去一年，制定来年目标。可在全马各地的酒店或度假村举办，适合 20 至 500 人。
 - [公司年度晚宴策划｜全马 Annual Dinner｜CPT](https://yjlim31.github.io/cpt-website-draft-2/zh/annual-dinner.html): 全马公司年度晚宴策划：主题、舞台、司仪、颁奖、幸运抽奖和表演，适合 20 至 500 人，由我们全程安排。
