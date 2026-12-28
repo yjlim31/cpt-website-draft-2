@@ -33,12 +33,6 @@
     lastY = y;
   }, { passive: true });
 
-  /* ---------- client logos ---------- */
-  const logos = Array.from({ length: 17 }, (_, i) => `assets/Partners-${String(i + 1).padStart(2, '0')}.png`);
-  const fill = (el, list) => { if (!el) return; if (el.children.length) { el.innerHTML += el.innerHTML.replace(/<div>/g, '<div aria-hidden="true">'); return; } const h = list.map(s => `<div><img src="${s}" alt="Client logo"></div>`).join(''); el.innerHTML = h + h; };
-  fill(document.getElementById('logosA'), logos.slice(0, 9));
-  fill(document.getElementById('logosB'), logos.slice(9).concat(logos.slice(0, 2)));
-
   /* ---------- infinite marquees (speed reacts to scroll velocity) ---------- */
   const marquees = [...document.querySelectorAll('[data-marquee]')].map(el => {
     if (!el.dataset.cloned) { el.innerHTML += el.innerHTML; el.dataset.cloned = 1; }
