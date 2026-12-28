@@ -118,6 +118,28 @@
   // start right-going marquees at -w
   marquees.forEach(m => { if (m.dir > 0) m.x = -(m.el.scrollWidth / 2); });
 
+  /* ---------- client logos: three moving rows, running only while they are on screen ---------- */
+  const clients = document.querySelector('.client-rows');
+  if (clients && !reduce && 'IntersectionObserver' in window) {
+    clients.querySelectorAll('ul').forEach(ul => {
+      [...ul.children].forEach(li => {
+        const copy = li.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        copy.querySelector('img').alt = '';
+        ul.append(copy);
+      });
+    });
+    clients.classList.add('moving');
+    // logos outside the row are clipped, so lazy loading would show them late: load all when the section is near
+    const near = new IntersectionObserver(es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      near.disconnect();
+      clients.querySelectorAll('img').forEach(i => { i.loading = 'eager'; });
+    }, { rootMargin: '800px 0px' });
+    near.observe(clients);
+    new IntersectionObserver(es => clients.classList.toggle('in-view', es[es.length - 1].isIntersecting), { threshold: 0.3 }).observe(clients);
+  }
+
   if (reduce) { document.querySelectorAll('[data-reveal],[data-split],[data-hero]').forEach(e => e.style.opacity = 1); return; }
 
   /* ---------- hero entrance ---------- */
