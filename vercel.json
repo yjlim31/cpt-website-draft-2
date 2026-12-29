@@ -1,0 +1,279 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "installCommand": "",
+ "buildCommand": "node tools/build_prod.mjs",
+ "outputDirectory": "dist",
+ "redirects": [
+  {
+   "source": "/about-us",
+   "destination": "/about.html",
+   "permanent": true
+  },
+  {
+   "source": "/about-us/",
+   "destination": "/about.html",
+   "permanent": true
+  },
+  {
+   "source": "/our-course",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/our-course/",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/cpt-team-building",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/cpt-team-building/",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/cn/cpt-team-building-cn",
+   "destination": "/zh/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/cn/cpt-team-building-cn/",
+   "destination": "/zh/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/cn",
+   "destination": "/zh/",
+   "permanent": true
+  },
+  {
+   "source": "/cn/",
+   "destination": "/zh/",
+   "permanent": true
+  },
+  {
+   "source": "/contact-us",
+   "destination": "/#contact",
+   "permanent": true
+  },
+  {
+   "source": "/contact-us/",
+   "destination": "/#contact",
+   "permanent": true
+  },
+  {
+   "source": "/privacy-policy",
+   "destination": "/privacy.html",
+   "permanent": true
+  },
+  {
+   "source": "/privacy-policy/",
+   "destination": "/privacy.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/1-on-1-business-coaching",
+   "destination": "/business-coaching.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/1-on-1-business-coaching/",
+   "destination": "/business-coaching.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/basic-occupational-first-aid-cpr-aed-training",
+   "destination": "/first-aid-cpr-aed.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/basic-occupational-first-aid-cpr-aed-training/",
+   "destination": "/first-aid-cpr-aed.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/personality-talents-discovery",
+   "destination": "/personality-talents.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/personality-talents-discovery/",
+   "destination": "/personality-talents.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/points-of-you",
+   "destination": "/points-of-you.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/points-of-you/",
+   "destination": "/points-of-you.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/adventure-team-building",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/adventure-team-building/",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/campingteambuilding",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/campingteambuilding/",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/team-culture-enhancement",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/team-culture-enhancement/",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/high-performance-team-empowerment",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/high-performance-team-empowerment/",
+   "destination": "/team-building.html",
+   "permanent": true
+  },
+  {
+   "source": "/leader-awareness",
+   "destination": "/leadership-boot-camp.html",
+   "permanent": true
+  },
+  {
+   "source": "/leader-awareness/",
+   "destination": "/leadership-boot-camp.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/leader-awareness",
+   "destination": "/leadership-boot-camp.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/leader-awareness/",
+   "destination": "/leadership-boot-camp.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/bengkel-osh-coordinator",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/bengkel-osh-coordinator/",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/mental-awareness-through-essential-oils-flower",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/mental-awareness-through-essential-oils-flower/",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/empowering-talent",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/empowering-talent/",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/empowering-talent-3",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/project/empowering-talent-3/",
+   "destination": "/corporate-training.html",
+   "permanent": true
+  },
+  {
+   "source": "/careers",
+   "destination": "/careers.html",
+   "permanent": true
+  },
+  {
+   "source": "/careers/",
+   "destination": "/careers.html",
+   "permanent": true
+  },
+  {
+   "source": "/media",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/media/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/article",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/article/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/thank-you",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/thank-you/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/leadership-expedition.html",
+   "destination": "/team-building.html#bootcamp",
+   "permanent": true
+  },
+  {
+   "source": "/staff-appreciation.html",
+   "destination": "/annual-dinner.html",
+   "permanent": true
+  }
+ ]
+}
